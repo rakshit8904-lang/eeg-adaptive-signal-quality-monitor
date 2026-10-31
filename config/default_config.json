@@ -1,0 +1,49 @@
+{
+  "seed": 20261029,
+  "data_dir": "data/raw",
+  "output_dir": "outputs",
+  "edf_files": [],
+  "channel_name": null,
+  "simulation_fs_hz": 512.0,
+  "window_seconds": 2.0,
+  "preprocess_band_hz": [
+    1.0,
+    30.0
+  ],
+  "carrier_hz": 100.0,
+  "carrier_amplitude": 1.0,
+  "pilot_amplitude": 0.5,
+  "pilot_duration_seconds": 1.5,
+  "interferers": [
+    {
+      "frequency_hz": 108.0,
+      "amplitude": 0.25,
+      "phase_rad": 0.2
+    },
+    {
+      "frequency_hz": 113.0,
+      "amplitude": 0.18,
+      "phase_rad": -0.7
+    },
+    {
+      "frequency_hz": 121.0,
+      "amplitude": 0.12,
+      "phase_rad": 1.1
+    }
+  ],
+  "receiver_frequency_offset_hz": 0.7,
+  "receiver_phase_offset_deg": 25.0,
+  "pde_r": 0.08,
+  "pde_steps": 2,
+  "sir_good_db": 10.0,
+  "sir_moderate_db": 0.0,
+  "markov_smoothing": 1.0,
+  "source_sampling_rate_hz": 200.0,
+  "csv_channels": [
+    "Cz"
+  ],
+  "csv_amplitude_units": "dataset_units_unverified",
+  "csv_scale_to_microvolts": 1.0,
+  "save_window_arrays": false,
+  "group_split_column": "subject"
+}

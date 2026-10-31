@@ -1,0 +1,49 @@
+{
+  "recordings": [
+    "s19_ex07(1).csv",
+    "s17_ex02_s02(1).csv",
+    "s17_ex02_s03(1).csv",
+    "s17_ex05.csv",
+    "s17_ex06.csv",
+    "s17_ex07.csv",
+    "s18_ex07.csv",
+    "s18_ex08.csv",
+    "s18_ex09.csv",
+    "s18_ex10.csv",
+    "s14_ex07.csv",
+    "s14_ex08.csv",
+    "s14_ex09.csv",
+    "s14_ex10.csv",
+    "s15_ex01_s01.csv",
+    "s15_ex01_s02.csv",
+    "s15_ex01_s03.csv",
+    "s15_ex02_s01.csv",
+    "s15_ex02_s02.csv",
+    "s15_ex02_s03.csv"
+  ],
+  "recording_count": 20,
+  "channels": [
+    "T7",
+    "F8",
+    "Cz",
+    "P4"
+  ],
+  "source_sampling_rate_hz": 200.0,
+  "simulation_sampling_rate_hz": 512.0,
+  "amplitude_units": "dataset_units_unverified",
+  "awgn_enabled": false,
+  "experiment1_interferers_hz": [
+    108,
+    113,
+    121
+  ],
+  "experiment2_interference": "none",
+  "default_analysis_channel": "Cz",
+  "available_channels": [
+    "T7",
+    "F8",
+    "Cz",
+    "P4"
+  ],
+  "note": "Default pipeline processes Cz to keep runtime manageable; set csv_channels in config to any/all available channels."
+}

@@ -1,0 +1,1 @@
+Place public/authorized EDF files in `data/raw/`. The included `S001R01.edf` and `S001R02.edf` were supplied with the working project. Do not add private recordings or credentials to a public repository. MNE reads EDF and converts values to SI units; preprocessing converts to microvolt-scaled values for numerical display.
